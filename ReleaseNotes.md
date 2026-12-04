@@ -2,6 +2,12 @@
 
 # Release Notes Secure-Message-Gateway
 
+## Release 1.1.2
+- Updated minor/patch versions of dependencies
+- updated docker base image to gematik1/osadl-alpine-openjdk25-jre:1.1.4
+- updated spring-parent to 4.1.19
+- switched to jackson 3
+
 ## Release 1.1.1
 - updated spring-parent to version 4.1.11
 - updated base-image to 1.0.7
