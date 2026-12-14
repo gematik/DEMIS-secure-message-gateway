@@ -2,6 +2,9 @@
 
 # Release Notes Secure-Message-Gateway
 
+## Release 2.0.0
+- multiplatform support added 
+
 ## Release 1.1.2
 - Updated minor/patch versions of dependencies
 - updated docker base image to gematik1/osadl-alpine-openjdk25-jre:1.1.4
